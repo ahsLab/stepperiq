@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420319973103",
+    "project_id": "stepperiq",
+    "storage_bucket": "stepperiq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420319973103:android:408892b81846597a22151a",
+        "android_client_info": {
+          "package_name": "com.usprocoding.stepperiq.stepperiq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiiWsLHxM26KyYD_dQbtg6oDjIPAUf-AI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

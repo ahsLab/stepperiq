@@ -1,0 +1,84 @@
+{
+  "app": {
+    "title": "StepperIQ",
+    "subtitle": "IQ'nuzu Adım Adım Geliştirin"
+  },
+  "auth": {
+    "login": "Giriş Yap",
+    "signup": "Kayıt Ol",
+    "logout": "Çıkış Yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "confirmPassword": "Şifreyi Onayla",
+    "forgotPassword": "Şifremi Unuttum?",
+    "loginWithGoogle": "Google ile Giriş Yap",
+    "loginWithApple": "Apple ile Giriş Yap",
+    "dontHaveAccount": "Hesabınız yok mu?",
+    "alreadyHaveAccount": "Zaten hesabınız var mı?",
+    "signUpHere": "Buradan kayıt olun",
+    "loginHere": "Buradan giriş yapın"
+  },
+  "game": {
+    "sudoku": "Sudoku",
+    "iqChallenge": "IQ Mücadelesi",
+    "level": "Seviye",
+    "score": "Puan",
+    "time": "Süre",
+    "moves": "Hamle",
+    "mistakes": "Hata",
+    "completed": "Tamamlandı",
+    "locked": "Kilitli",
+    "unlock": "Kilidi Aç",
+    "retry": "Tekrar Dene",
+    "next": "Sonraki",
+    "previous": "Önceki",
+    "pause": "Duraklat",
+    "resume": "Devam Et",
+    "quit": "Çık"
+  },
+  "challenge": {
+    "title": "Mücadeleler",
+    "sendChallenge": "Mücadele Gönder",
+    "acceptChallenge": "Mücadeleyi Kabul Et",
+    "declineChallenge": "Mücadeleyi Reddet",
+    "challengeSent": "Mücadele gönderildi!",
+    "challengeAccepted": "Mücadele kabul edildi!",
+    "challengeDeclined": "Mücadele reddedildi!",
+    "noChallenges": "Henüz mücadele yok"
+  },
+  "analysis": {
+    "title": "Oyun Analizi",
+    "performance": "Performans",
+    "accuracy": "Doğruluk",
+    "speed": "Hız",
+    "efficiency": "Verimlilik",
+    "improvement": "Geliştirilecek Alanlar",
+    "strengths": "Güçlü Yönleriniz",
+    "recommendations": "Öneriler"
+  },
+  "profile": {
+    "title": "Profil",
+    "editProfile": "Profili Düzenle",
+    "settings": "Ayarlar",
+    "language": "Dil",
+    "theme": "Tema",
+    "notifications": "Bildirimler",
+    "about": "Hakkında",
+    "version": "Versiyon"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı",
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "back": "Geri",
+    "next": "Sonraki",
+    "done": "Tamam",
+    "yes": "Evet",
+    "no": "Hayır",
+    "ok": "Tamam"
+  }
+}

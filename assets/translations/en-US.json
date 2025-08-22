@@ -1,0 +1,84 @@
+{
+  "app": {
+    "title": "StepperIQ",
+    "subtitle": "Develop your IQ Step by Step"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "loginWithGoogle": "Login with Google",
+    "loginWithApple": "Login with Apple",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "signUpHere": "Sign up here",
+    "loginHere": "Login here"
+  },
+  "game": {
+    "sudoku": "Sudoku",
+    "iqChallenge": "IQ Challenge",
+    "level": "Level",
+    "score": "Score",
+    "time": "Time",
+    "moves": "Moves",
+    "mistakes": "Mistakes",
+    "completed": "Completed",
+    "locked": "Locked",
+    "unlock": "Unlock",
+    "retry": "Retry",
+    "next": "Next",
+    "previous": "Previous",
+    "pause": "Pause",
+    "resume": "Resume",
+    "quit": "Quit"
+  },
+  "challenge": {
+    "title": "Challenges",
+    "sendChallenge": "Send Challenge",
+    "acceptChallenge": "Accept Challenge",
+    "declineChallenge": "Decline Challenge",
+    "challengeSent": "Challenge sent!",
+    "challengeAccepted": "Challenge accepted!",
+    "challengeDeclined": "Challenge declined!",
+    "noChallenges": "No challenges yet"
+  },
+  "analysis": {
+    "title": "Game Analysis",
+    "performance": "Performance",
+    "accuracy": "Accuracy",
+    "speed": "Speed",
+    "efficiency": "Efficiency",
+    "improvement": "Areas for Improvement",
+    "strengths": "Your Strengths",
+    "recommendations": "Recommendations"
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "settings": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "about": "About",
+    "version": "Version"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  }
+}
